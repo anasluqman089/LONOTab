@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f5_02_diff",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch2: Differentiation",
+  "formula": "d/dx(ax^n) = a*n*x^(n-1)\nProduct: u(dv/dx) + v(du/dx)\nStationary Point: dy/dx = 0",
+  "audio": "/audio/addmath_f5_02_diff.wav",
+  "quiz_keywords": [
+    "zero",
+    "stationary"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f5_04_kinetics",
+  "subject": "Additional Science",
+  "topic": "F5 Ch4: Chemical Kinetics (Collision Theory)",
+  "formula": "Effective Collision requires:\n1) Energy >= Activation Energy (Ea)\n2) Correct collision orientation",
+  "audio": "/audio/addsci_f5_04_kinetics.wav",
+  "quiz_keywords": [
+    "activation energy",
+    "orientation"
+  ],
+  "draw": []
+}

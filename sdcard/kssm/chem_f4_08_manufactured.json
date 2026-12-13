@@ -1,0 +1,13 @@
+{
+  "id": "chem_f4_08_manufactured",
+  "subject": "Chemistry",
+  "topic": "F4 Ch8: Manufactured Substances in Industry",
+  "formula": "Haber (Ammonia): Fe catalyst, 450C, 200atm\nContact (H2SO4): V2O5 catalyst, 450C, 1atm",
+  "audio": "/audio/chem_f4_08_manufactured.wav",
+  "quiz_keywords": [
+    "haber",
+    "contact",
+    "iron"
+  ],
+  "draw": []
+}

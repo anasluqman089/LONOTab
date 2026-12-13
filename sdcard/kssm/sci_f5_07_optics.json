@@ -1,0 +1,13 @@
+{
+  "id": "sci_f5_07_optics",
+  "subject": "Science",
+  "topic": "F5 Ch7: Light and Optics",
+  "formula": "Convex Lens: Converging (Real/Virtual)\nConcave Lens: Diverging (Always Virtual)\nMagnification m = v / u",
+  "audio": "/audio/sci_f5_07_optics.wav",
+  "quiz_keywords": [
+    "convex",
+    "concave",
+    "virtual"
+  ],
+  "draw": []
+}

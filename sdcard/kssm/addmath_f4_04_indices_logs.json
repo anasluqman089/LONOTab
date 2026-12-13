@@ -1,0 +1,13 @@
+{
+  "id": "addmath_f4_04_indices_logs",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch4: Indices, Surds & Logarithms",
+  "formula": "log_a(xy) = log_a(x) + log_a(y)\nlog_a(x/y) = log_a(x) - log_a(y)\nChange Base: log_a(b) = log_c(b)/log_c(a)",
+  "audio": "/audio/addmath_f4_04_indices_logs.wav",
+  "quiz_keywords": [
+    "addition",
+    "subtraction",
+    "change base"
+  ],
+  "draw": []
+}

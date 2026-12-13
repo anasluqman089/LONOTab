@@ -1,0 +1,13 @@
+{
+  "id": "sci_f5_04_rate",
+  "subject": "Science",
+  "topic": "F5 Ch4: Rate of Reaction",
+  "formula": "Rate = Change in Quantity / Time\n4 Factors: Temp, Concentration,\nSurface Area, Catalyst",
+  "audio": "/audio/sci_f5_04_rate.wav",
+  "quiz_keywords": [
+    "catalyst",
+    "temperature",
+    "surface area"
+  ],
+  "draw": []
+}

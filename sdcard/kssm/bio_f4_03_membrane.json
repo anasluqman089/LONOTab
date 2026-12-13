@@ -1,0 +1,13 @@
+{
+  "id": "bio_f4_03_membrane",
+  "subject": "Biology",
+  "topic": "F4 Ch3: Movement Across Plasma Membrane",
+  "formula": "Passive: Simple/Facilitated Diffusion, Osmosis\nActive Transport: Needs ATP + Carrier Protein\nHypertonic -> Crenation/Plasmolysis",
+  "audio": "/audio/bio_f4_03_membrane.wav",
+  "quiz_keywords": [
+    "osmosis",
+    "active transport",
+    "atp"
+  ],
+  "draw": []
+}

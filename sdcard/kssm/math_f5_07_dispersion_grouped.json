@@ -1,0 +1,12 @@
+{
+  "id": "math_f5_07_dispersion_grouped",
+  "subject": "Mathematics",
+  "topic": "F5 Ch7: Measures of Dispersion (Grouped Data)",
+  "formula": "Mean = Sum(f * x) / Sum(f)\nVariance = [Sum(f * x^2) / Sum(f)] - Mean^2",
+  "audio": "/audio/math_f5_07_dispersion_grouped.wav",
+  "quiz_keywords": [
+    "midpoint",
+    "frequency"
+  ],
+  "draw": []
+}

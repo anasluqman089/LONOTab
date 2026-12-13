@@ -1,0 +1,12 @@
+{
+  "id": "sci_f5_05_carbon",
+  "subject": "Science",
+  "topic": "F5 Ch5: Carbon Compounds",
+  "formula": "Alkane: CnH(2n+2) | Alkene: CnH2n\nFermentation: Glucose -> Ethanol + CO2\nEsterification: Alcohol + Acid -> Ester + H2O",
+  "audio": "/audio/sci_f5_05_carbon.wav",
+  "quiz_keywords": [
+    "ethanol",
+    "ester"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sci_f5_08_pressure",
+  "subject": "Science",
+  "topic": "F5 Ch8: Force and Pressure",
+  "formula": "Pressure P = F / A (Pa)\nPascal's Principle: F1 / A1 = F2 / A2\nBernoulli: High fluid speed = Low pressure",
+  "audio": "/audio/sci_f5_08_pressure.wav",
+  "quiz_keywords": [
+    "pascal",
+    "bernoulli"
+  ],
+  "draw": []
+}

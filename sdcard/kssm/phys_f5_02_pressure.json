@@ -1,0 +1,12 @@
+{
+  "id": "phys_f5_02_pressure",
+  "subject": "Physics",
+  "topic": "F5 Ch2: Pressure (Liquid & Buoyancy)",
+  "formula": "Liquid Pressure: P = h * rho * g\nPascal: F1 / A1 = F2 / A2\nBuoyant Force: Fb = rho * V * g",
+  "audio": "/audio/phys_f5_02_pressure.wav",
+  "quiz_keywords": [
+    "rho",
+    "archimedes"
+  ],
+  "draw": []
+}

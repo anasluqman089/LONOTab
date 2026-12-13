@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_07_coord_geom",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch7: Coordinate Geometry",
+  "formula": "Divisor Point: ((nx1+mx2)/(m+n), (ny1+my2)/(m+n))\nPerpendicular Lines: m1 * m2 = -1",
+  "audio": "/audio/addmath_f4_07_coord_geom.wav",
+  "quiz_keywords": [
+    "negative 1",
+    "perpendicular"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bio_f5_09_env_sust",
+  "subject": "Biology",
+  "topic": "F5 Ch9: Environmental Sustainability",
+  "formula": "Eutrophication: Excess nitrate/phosphate ->\nAlgal bloom -> Blocks light -> High BOD\nGreenhouse Gases: CO2, CH4, N2O",
+  "audio": "/audio/bio_f5_09_env_sust.wav",
+  "quiz_keywords": [
+    "eutrophication",
+    "algal bloom"
+  ],
+  "draw": []
+}

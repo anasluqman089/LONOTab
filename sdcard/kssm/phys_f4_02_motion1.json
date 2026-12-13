@@ -1,0 +1,46 @@
+{
+  "id": "phys_f4_02_motion1",
+  "subject": "Physics",
+  "topic": "F4 Ch2: Force and Motion I",
+  "formula": "v = u + at | s = ut + 0.5at^2\nv^2 = u^2 + 2as | F = ma\nImpulse Ft = mv - mu",
+  "audio": "/audio/phys_f4_02_motion1.wav",
+  "quiz_keywords": [
+    "m a",
+    "impulse"
+  ],
+  "draw": [
+    {
+      "cmd": "line",
+      "x1": 470,
+      "y1": 250,
+      "x2": 760,
+      "y2": 250
+    },
+    {
+      "cmd": "rect",
+      "x": 570,
+      "y": 180,
+      "w": 90,
+      "h": 70
+    },
+    {
+      "cmd": "label",
+      "x": 598,
+      "y": 220,
+      "text": "m"
+    },
+    {
+      "cmd": "arrow",
+      "x1": 660,
+      "y1": 215,
+      "x2": 745,
+      "y2": 215
+    },
+    {
+      "cmd": "label",
+      "x": 675,
+      "y": 205,
+      "text": "F = ma"
+    }
+  ]
+}

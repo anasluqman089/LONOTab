@@ -1,0 +1,12 @@
+{
+  "id": "math_f5_02_matrices",
+  "subject": "Mathematics",
+  "topic": "F5 Ch2: Matrices",
+  "formula": "M = [a b; c d]\nM^-1 = 1/(ad - bc) * [d -b; -c a]",
+  "audio": "/audio/math_f5_02_matrices.wav",
+  "quiz_keywords": [
+    "determinant",
+    "a d minus b c"
+  ],
+  "draw": []
+}

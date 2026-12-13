@@ -1,0 +1,12 @@
+{
+  "id": "sci_f4_11_motion",
+  "subject": "Science",
+  "topic": "F4 Ch11: Force and Motion (Free Fall)",
+  "formula": "Speed = Distance / Time\nAcceleration a = (v - u) / t\nGravity g = 9.81 m/s^2 (or 10 m/s^2)",
+  "audio": "/audio/sci_f4_11_motion.wav",
+  "quiz_keywords": [
+    "9.81",
+    "velocity"
+  ],
+  "draw": []
+}

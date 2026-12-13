@@ -1,0 +1,12 @@
+{
+  "id": "bio_f4_04_chem_cell",
+  "subject": "Biology",
+  "topic": "F4 Ch4: Chemical Composition in Cell",
+  "formula": "Carbohydrate (C,H,O) | Protein (C,H,O,N)\nDNA: Double helix (A-T, C-G)\nRNA: Single strand (A-U, C-G)",
+  "audio": "/audio/bio_f4_04_chem_cell.wav",
+  "quiz_keywords": [
+    "dna",
+    "adenine"
+  ],
+  "draw": []
+}

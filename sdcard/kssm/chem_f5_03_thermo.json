@@ -1,0 +1,12 @@
+{
+  "id": "chem_f5_03_thermo",
+  "subject": "Chemistry",
+  "topic": "F5 Ch3: Thermochemistry",
+  "formula": "Q = m * c * theta\nDelta H = -Q / n (kJ/mol)\n(-Delta H = Exothermic, +Delta H = Endothermic)",
+  "audio": "/audio/chem_f5_03_thermo.wav",
+  "quiz_keywords": [
+    "exothermic",
+    "q over n"
+  ],
+  "draw": []
+}

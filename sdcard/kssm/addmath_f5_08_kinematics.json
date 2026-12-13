@@ -1,0 +1,13 @@
+{
+  "id": "addmath_f5_08_kinematics",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch8: Kinematics of Linear Motion",
+  "formula": "v = ds/dt | a = dv/dt\ns = Int(v dt) | v = Int(a dt)\nMax velocity: a = 0 | Instant rest: v = 0",
+  "audio": "/audio/addmath_f5_08_kinematics.wav",
+  "quiz_keywords": [
+    "velocity",
+    "acceleration",
+    "rest"
+  ],
+  "draw": []
+}

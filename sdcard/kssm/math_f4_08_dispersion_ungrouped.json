@@ -1,0 +1,12 @@
+{
+  "id": "math_f4_08_dispersion_ungrouped",
+  "subject": "Mathematics",
+  "topic": "F4 Ch8: Measures of Dispersion (Ungrouped)",
+  "formula": "Range = Max - Min\nIQR = Q3 - Q1\nVariance = Sum(x - mean)^2 / N",
+  "audio": "/audio/math_f4_08_dispersion_ungrouped.wav",
+  "quiz_keywords": [
+    "Q3 minus Q1",
+    "variance"
+  ],
+  "draw": []
+}

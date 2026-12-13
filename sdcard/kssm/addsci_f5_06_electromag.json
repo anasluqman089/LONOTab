@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f5_06_electromag",
+  "subject": "Additional Science",
+  "topic": "F5 Ch6: Electromagnetism",
+  "formula": "Transformer: Vs / Vp = Ns / Np\nStep-up: Ns > Np | Step-down: Ns < Np",
+  "audio": "/audio/addsci_f5_06_electromag.wav",
+  "quiz_keywords": [
+    "transformer",
+    "turns"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bio_f5_08_ecosystem",
+  "subject": "Biology",
+  "topic": "F5 Ch8: Ecosystem (Sampling Formulas)",
+  "formula": "Quadrat Density = Total / (N * Area)\nCapture-Recapture: N = (M * C) / R\nNitrogen Fixation: Rhizobium in root nodules",
+  "audio": "/audio/bio_f5_08_ecosystem.wav",
+  "quiz_keywords": [
+    "m times c divided by r",
+    "rhizobium"
+  ],
+  "draw": []
+}

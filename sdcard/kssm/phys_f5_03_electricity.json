@@ -1,0 +1,12 @@
+{
+  "id": "phys_f5_03_electricity",
+  "subject": "Physics",
+  "topic": "F5 Ch3: Electricity",
+  "formula": "V = I * R | Q = I * t | E = V * Q\nEMF: E = I*(R + r) = V + I*r\nPower: P = V*I = I^2*R = V^2/R",
+  "audio": "/audio/phys_f5_03_electricity.wav",
+  "quiz_keywords": [
+    "internal resistance",
+    "ohm"
+  ],
+  "draw": []
+}

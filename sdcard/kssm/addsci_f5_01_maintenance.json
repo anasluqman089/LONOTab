@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f5_01_maintenance",
+  "subject": "Additional Science",
+  "topic": "F5 Ch1: Maintenance of Life (Homeostasis)",
+  "formula": "Negative Feedback Loop:\nHigh Glucose -> Insulin -> Glycogen\nLow Glucose -> Glucagon -> Glucose",
+  "audio": "/audio/addsci_f5_01_maintenance.wav",
+  "quiz_keywords": [
+    "homeostasis",
+    "glucagon"
+  ],
+  "draw": []
+}

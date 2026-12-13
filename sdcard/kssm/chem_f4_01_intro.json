@@ -1,0 +1,12 @@
+{
+  "id": "chem_f4_01_intro",
+  "subject": "Chemistry",
+  "topic": "F4 Ch1: Introduction to Chemistry",
+  "formula": "Scientific Method:\nObservation -> Hypothesis -> Variables ->\nExperiment -> Data -> Conclusion",
+  "audio": "/audio/chem_f4_01_intro.wav",
+  "quiz_keywords": [
+    "variables",
+    "hypothesis"
+  ],
+  "draw": []
+}

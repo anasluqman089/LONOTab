@@ -1,0 +1,12 @@
+{
+  "id": "chem_f4_06_acids",
+  "subject": "Chemistry",
+  "topic": "F4 Ch6: Acids, Bases and Salts",
+  "formula": "pH = -log10[H+] | n = M*V / 1000\nTitration: (Ma * Va) / (Mb * Vb) = a / b\nInsoluble Salt: Double Decomposition",
+  "audio": "/audio/chem_f4_06_acids.wav",
+  "quiz_keywords": [
+    "titration",
+    "p h"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "phys_f5_06_nuclear",
+  "subject": "Physics",
+  "topic": "F5 Ch6: Nuclear Physics",
+  "formula": "Half-life: N = N0 * (0.5)^n\nMass-Energy: E = m * c^2\nAlpha (He-4), Beta (e-), Gamma (EM wave)",
+  "audio": "/audio/phys_f5_06_nuclear.wav",
+  "quiz_keywords": [
+    "half life",
+    "c squared"
+  ],
+  "draw": []
+}

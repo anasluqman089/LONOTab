@@ -1,0 +1,12 @@
+{
+  "id": "phys_f4_04_heat",
+  "subject": "Physics",
+  "topic": "F4 Ch4: Heat & Gas Laws",
+  "formula": "Q = m*c*theta | Q = m*l\nBoyle: P1V1 = P2V2 | Charles: V1/T1 = V2/T2\nGay-Lussac: P1/T1 = P2/T2 (T in Kelvin)",
+  "audio": "/audio/phys_f4_04_heat.wav",
+  "quiz_keywords": [
+    "kelvin",
+    "m c theta"
+  ],
+  "draw": []
+}

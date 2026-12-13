@@ -1,0 +1,12 @@
+{
+  "id": "chem_f4_02_atom",
+  "subject": "Chemistry",
+  "topic": "F4 Ch2: Matter and Atomic Structure",
+  "formula": "Nucleon A = Protons + Neutrons\nElectron Shell Max: 2 . 8 . 8 . 2\nValence e- = Outer shell electrons",
+  "audio": "/audio/chem_f4_02_atom.wav",
+  "quiz_keywords": [
+    "valence",
+    "nucleon"
+  ],
+  "draw": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bio_f4_12_coord",
+  "subject": "Biology",
+  "topic": "F4 Ch12: Coordination & Response",
+  "formula": "Reflex Arc: Receptor -> Afferent ->\nInterneuron -> Efferent -> Effector\nSynapse: Neurotransmitter crosses gap",
+  "audio": "/audio/bio_f4_12_coord.wav",
+  "quiz_keywords": [
+    "afferent",
+    "efferent",
+    "synapse"
+  ],
+  "draw": []
+}

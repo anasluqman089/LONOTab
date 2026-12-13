@@ -1,0 +1,12 @@
+{
+  "id": "math_f4_03_logic",
+  "subject": "Mathematics",
+  "topic": "F4 Ch3: Logical Reasoning",
+  "formula": "Implication: If p, then q\nConverse: If q, then p\nInverse: If ~p, then ~q\nContrapositive: If ~q, then ~p",
+  "audio": "/audio/math_f4_03_logic.wav",
+  "quiz_keywords": [
+    "converse",
+    "contrapositive"
+  ],
+  "draw": []
+}

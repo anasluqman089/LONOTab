@@ -1,0 +1,12 @@
+{
+  "id": "phys_f4_01_measure",
+  "subject": "Physics",
+  "topic": "F4 Ch1: Measurement",
+  "formula": "Scalar: Magnitude only (Mass, Speed)\nVector: Magnitude + Direction (Force)\nPeriod T = 1 / f",
+  "audio": "/audio/phys_f4_01_measure.wav",
+  "quiz_keywords": [
+    "scalar",
+    "vector"
+  ],
+  "draw": []
+}

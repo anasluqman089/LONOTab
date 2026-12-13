@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f5_06_trig_func",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch6: Trigonometric Functions",
+  "formula": "sin^2(x) + cos^2(x) = 1\nsin(2x) = 2sin(x)cos(x)\ncos(2x) = cos^2(x) - sin^2(x)",
+  "audio": "/audio/addmath_f5_06_trig_func.wav",
+  "quiz_keywords": [
+    "double angle",
+    "equals 1"
+  ],
+  "draw": []
+}

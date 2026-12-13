@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_06_linear_law",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch6: Linear Law",
+  "formula": "Reduce non-linear to Y = mX + c\nEx: y = ax^b -> log(y) = b*log(x) + log(a)\nGradient m = b, Y-intercept c = log(a)",
+  "audio": "/audio/addmath_f4_06_linear_law.wav",
+  "quiz_keywords": [
+    "gradient",
+    "intercept"
+  ],
+  "draw": []
+}

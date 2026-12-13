@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f5_03_integration",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch3: Integration",
+  "formula": "Int(ax^n dx) = a*x^(n+1)/(n+1) + c\nArea under curve = Int_a^b y dx\nVolume = pi * Int_a^b y^2 dx",
+  "audio": "/audio/addmath_f5_03_integration.wav",
+  "quiz_keywords": [
+    "pi",
+    "area"
+  ],
+  "draw": []
+}

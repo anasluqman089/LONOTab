@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f4_07_waves",
+  "subject": "Additional Science",
+  "topic": "F4 Ch7: Waves and Optics",
+  "formula": "v = f * lambda\nn = sin(i) / sin(r)\nCritical Angle: sin(c) = 1 / n",
+  "audio": "/audio/addsci_f4_07_waves.wav",
+  "quiz_keywords": [
+    "critical angle",
+    "reflection"
+  ],
+  "draw": []
+}

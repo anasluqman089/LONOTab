@@ -1,0 +1,12 @@
+{
+  "id": "math_f4_05_graph_network",
+  "subject": "Mathematics",
+  "topic": "F4 Ch5: Network in Graph Theory",
+  "formula": "Sum of Degrees = 2 * E\n(E = number of edges)\nTree: V vertices -> (V - 1) edges",
+  "audio": "/audio/math_f4_05_graph_network.wav",
+  "quiz_keywords": [
+    "twice",
+    "edges"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "math_f5_01_variation",
+  "subject": "Mathematics",
+  "topic": "F5 Ch1: Variation",
+  "formula": "Direct: y = kx\nInverse: y = k / x\nCombined: y = (k * x) / z",
+  "audio": "/audio/math_f5_01_variation.wav",
+  "quiz_keywords": [
+    "constant k",
+    "k over x"
+  ],
+  "draw": []
+}

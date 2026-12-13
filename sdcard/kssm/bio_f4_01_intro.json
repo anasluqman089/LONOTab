@@ -1,0 +1,12 @@
+{
+  "id": "bio_f4_01_intro",
+  "subject": "Biology",
+  "topic": "F4 Ch1: Introduction to Biology & Lab Rules",
+  "formula": "Planes: Sagittal, Frontal, Horizontal\nAxes: X = Manipulated, Y = Responding",
+  "audio": "/audio/bio_f4_01_intro.wav",
+  "quiz_keywords": [
+    "x axis",
+    "y axis"
+  ],
+  "draw": []
+}

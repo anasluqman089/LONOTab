@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f4_04_stoich",
+  "subject": "Additional Science",
+  "topic": "F4 Ch4: Stoichiometry & Chemical Formulae",
+  "formula": "n = Mass / Mr\n% Yield = (Actual / Theoretical) * 100%\nEmpirical Formula: Simplest whole ratio",
+  "audio": "/audio/addsci_f4_04_stoich.wav",
+  "quiz_keywords": [
+    "empirical",
+    "yield"
+  ],
+  "draw": []
+}

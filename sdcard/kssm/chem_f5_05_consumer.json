@@ -1,0 +1,12 @@
+{
+  "id": "chem_f5_05_consumer",
+  "subject": "Chemistry",
+  "topic": "F5 Ch5: Consumer and Industrial Chemistry",
+  "formula": "Soap: Hydrophilic head + Hydrophobic tail\nDetergent: Effective in hard water (Ca2+/Mg2+)\nNanotechnology: 1 nm = 10^-9 m",
+  "audio": "/audio/chem_f5_05_consumer.wav",
+  "quiz_keywords": [
+    "hard water",
+    "scum"
+  ],
+  "draw": []
+}

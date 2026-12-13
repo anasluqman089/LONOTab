@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f5_05_prob_dist",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch5: Probability Distribution (Binomial & Normal)",
+  "formula": "Binomial: P(X=r) = nCr * p^r * q^(n-r)\nMean = np | Variance = npq\nNormal Z-score: Z = (X - mu) / sigma",
+  "audio": "/audio/addmath_f5_05_prob_dist.wav",
+  "quiz_keywords": [
+    "n p q",
+    "z score"
+  ],
+  "draw": []
+}

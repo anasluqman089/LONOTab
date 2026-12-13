@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f5_05_energy",
+  "subject": "Additional Science",
+  "topic": "F5 Ch5: Energy and Sustainability",
+  "formula": "Efficiency = (Useful Out / Total In) * 100%\nSolar PV: Light -> Electrical Energy",
+  "audio": "/audio/addsci_f5_05_energy.wav",
+  "quiz_keywords": [
+    "efficiency",
+    "solar"
+  ],
+  "draw": []
+}

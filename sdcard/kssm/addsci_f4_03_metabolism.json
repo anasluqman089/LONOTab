@@ -1,0 +1,13 @@
+{
+  "id": "addsci_f4_03_metabolism",
+  "subject": "Additional Science",
+  "topic": "F4 Ch3: Cell Biology & Metabolism",
+  "formula": "Catabolism: Breaks down (Releases ATP)\nAnabolism: Builds up (Uses ATP)\nEnzymes lower activation energy",
+  "audio": "/audio/addsci_f4_03_metabolism.wav",
+  "quiz_keywords": [
+    "catabolism",
+    "anabolism",
+    "enzyme"
+  ],
+  "draw": []
+}

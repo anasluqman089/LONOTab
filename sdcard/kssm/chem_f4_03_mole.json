@@ -1,0 +1,13 @@
+{
+  "id": "chem_f4_03_mole",
+  "subject": "Chemistry",
+  "topic": "F4 Ch3: Mole Concept, Formulae & Equations",
+  "formula": "n = Mass/Mr | n = Particles/(6.02e23)\nn = Volume / 24 dm^3 (RTP)\n(22.4 dm^3 at STP)",
+  "audio": "/audio/chem_f4_03_mole.wav",
+  "quiz_keywords": [
+    "24",
+    "avogadro",
+    "molar mass"
+  ],
+  "draw": []
+}

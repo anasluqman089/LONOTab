@@ -1,0 +1,13 @@
+{
+  "id": "sci_f4_12_nuclear",
+  "subject": "Science",
+  "topic": "F4 Ch12: Nuclear Energy",
+  "formula": "Nuclear Fission: Heavy nucleus splits\nNuclear Fusion: Light nuclei combine\nControl Rods: Boron / Cadmium absorb neutrons",
+  "audio": "/audio/sci_f4_12_nuclear.wav",
+  "quiz_keywords": [
+    "fission",
+    "fusion",
+    "uranium"
+  ],
+  "draw": []
+}

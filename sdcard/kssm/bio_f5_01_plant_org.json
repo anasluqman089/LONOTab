@@ -1,0 +1,12 @@
+{
+  "id": "bio_f5_01_plant_org",
+  "subject": "Biology",
+  "topic": "F5 Ch1: Organisation of Plant Tissues & Growth",
+  "formula": "Apical Meristem: Primary growth (Length)\nLateral Meristem (Cambium): Secondary (Width)\nGrowth Curve: Sigmoid (Lag, Log, Stationary)",
+  "audio": "/audio/bio_f5_01_plant_org.wav",
+  "quiz_keywords": [
+    "meristem",
+    "cambium"
+  ],
+  "draw": []
+}

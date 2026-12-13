@@ -1,0 +1,13 @@
+{
+  "id": "chem_f5_02_carbon",
+  "subject": "Chemistry",
+  "topic": "F5 Ch2: Carbon Compounds (Homologous Series)",
+  "formula": "Alkane: CnH(2n+2) | Alkene: CnH2n\nAlcohol: CnH(2n+1)OH\nCarboxylic Acid: CnH(2n+1)COOH",
+  "audio": "/audio/chem_f5_02_carbon.wav",
+  "quiz_keywords": [
+    "alkane",
+    "alkene",
+    "alcohol"
+  ],
+  "draw": []
+}

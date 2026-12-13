@@ -1,0 +1,12 @@
+{
+  "id": "phys_f5_07_quantum",
+  "subject": "Physics",
+  "topic": "F5 Ch7: Quantum Physics",
+  "formula": "Photon Energy: E = h * f = (h * c)/lambda\nde Broglie: lambda = h / (m * v)\nPhotoelectric: h*f = W + 0.5*m*v_max^2",
+  "audio": "/audio/phys_f5_07_quantum.wav",
+  "quiz_keywords": [
+    "planck",
+    "work function"
+  ],
+  "draw": []
+}

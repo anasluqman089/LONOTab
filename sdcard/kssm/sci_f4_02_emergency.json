@@ -1,0 +1,13 @@
+{
+  "id": "sci_f4_02_emergency",
+  "subject": "Science",
+  "topic": "F4 Ch2: Emergency Help (CPR & Heimlich)",
+  "formula": "CPR Rate: 100-120 compressions/min\nDepth: 5-6 cm (30 comp : 2 breaths)\nHeimlich: Choking airway obstruction",
+  "audio": "/audio/sci_f4_02_emergency.wav",
+  "quiz_keywords": [
+    "30",
+    "100",
+    "heimlich"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f5_07_linear_prog",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch7: Linear Programming",
+  "formula": "1) Form inequality constraints\n2) Shade feasible region R\n3) Slide objective line k = ax + by to max/min",
+  "audio": "/audio/addmath_f5_07_linear_prog.wav",
+  "quiz_keywords": [
+    "feasible region",
+    "objective"
+  ],
+  "draw": []
+}

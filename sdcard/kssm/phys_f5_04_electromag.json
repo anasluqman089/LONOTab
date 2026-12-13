@@ -1,0 +1,13 @@
+{
+  "id": "phys_f5_04_electromag",
+  "subject": "Physics",
+  "topic": "F5 Ch4: Electromagnetism",
+  "formula": "Fleming Left-Hand Rule: Motor (Force)\nFleming Right-Hand Rule: Generator (Current)\nTransformer: Vs / Vp = Ns / Np",
+  "audio": "/audio/phys_f5_04_electromag.wav",
+  "quiz_keywords": [
+    "left hand",
+    "right hand",
+    "transformer"
+  ],
+  "draw": []
+}

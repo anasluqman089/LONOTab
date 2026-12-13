@@ -1,0 +1,13 @@
+{
+  "id": "addmath_f5_04_perm_comb",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch4: Permutation & Combination",
+  "formula": "Permutation (Order matters): nPr = n!/(n-r)!\nCombination (No order): nCr = n!/[r!(n-r)!]",
+  "audio": "/audio/addmath_f5_04_perm_comb.wav",
+  "quiz_keywords": [
+    "order",
+    "n p r",
+    "n c r"
+  ],
+  "draw": []
+}

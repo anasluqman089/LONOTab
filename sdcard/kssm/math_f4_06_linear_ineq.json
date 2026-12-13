@@ -1,0 +1,13 @@
+{
+  "id": "math_f4_06_linear_ineq",
+  "subject": "Mathematics",
+  "topic": "F4 Ch6: Linear Inequalities in Two Variables",
+  "formula": "y > mx + c : Shade ABOVE dashed line\ny <= mx + c : Shade BELOW solid line",
+  "audio": "/audio/math_f4_06_linear_ineq.wav",
+  "quiz_keywords": [
+    "dashed",
+    "solid",
+    "above"
+  ],
+  "draw": []
+}

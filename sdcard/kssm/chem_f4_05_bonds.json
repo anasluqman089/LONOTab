@@ -1,0 +1,78 @@
+{
+  "id": "chem_f4_05_bonds",
+  "subject": "Chemistry",
+  "topic": "F4 Ch5: Chemical Bonds (Ionic & Covalent)",
+  "formula": "Ionic: Metal transfers e- to Non-metal\nCovalent: Non-metals share e- pairs\nEx: CO2 double bond (O = C = O)",
+  "audio": "/audio/chem_f4_05_bonds.wav",
+  "quiz_keywords": [
+    "transfer",
+    "share",
+    "ionic"
+  ],
+  "draw": [
+    {
+      "cmd": "circle",
+      "x": 530,
+      "y": 200,
+      "r": 26
+    },
+    {
+      "cmd": "label",
+      "x": 524,
+      "y": 205,
+      "text": "O"
+    },
+    {
+      "cmd": "line",
+      "x1": 556,
+      "y1": 194,
+      "x2": 594,
+      "y2": 194
+    },
+    {
+      "cmd": "line",
+      "x1": 556,
+      "y1": 206,
+      "x2": 594,
+      "y2": 206
+    },
+    {
+      "cmd": "circle",
+      "x": 620,
+      "y": 200,
+      "r": 26
+    },
+    {
+      "cmd": "label",
+      "x": 614,
+      "y": 205,
+      "text": "C"
+    },
+    {
+      "cmd": "line",
+      "x1": 646,
+      "y1": 194,
+      "x2": 684,
+      "y2": 194
+    },
+    {
+      "cmd": "line",
+      "x1": 646,
+      "y1": 206,
+      "x2": 684,
+      "y2": 206
+    },
+    {
+      "cmd": "circle",
+      "x": 710,
+      "y": 200,
+      "r": 26
+    },
+    {
+      "cmd": "label",
+      "x": 704,
+      "y": 205,
+      "text": "O"
+    }
+  ]
+}

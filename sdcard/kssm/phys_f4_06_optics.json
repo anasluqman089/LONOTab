@@ -1,0 +1,12 @@
+{
+  "id": "phys_f4_06_optics",
+  "subject": "Physics",
+  "topic": "F4 Ch6: Light and Optics",
+  "formula": "Snell's Law: n = sin(i) / sin(r)\nn = c / v = 1 / sin(c)\nThin Lens: 1/f = 1/u + 1/v",
+  "audio": "/audio/phys_f4_06_optics.wav",
+  "quiz_keywords": [
+    "snell",
+    "critical angle"
+  ],
+  "draw": []
+}

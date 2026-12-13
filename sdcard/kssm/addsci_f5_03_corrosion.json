@@ -1,0 +1,13 @@
+{
+  "id": "addsci_f5_03_corrosion",
+  "subject": "Additional Science",
+  "topic": "F5 Ch3: Electrochemistry & Corrosion",
+  "formula": "Rusting: Fe -> Fe2+ + 2e-\nSacrificial Protection: Coat with Zn/Mg\n(More electropositive metal corrodes first)",
+  "audio": "/audio/addsci_f5_03_corrosion.wav",
+  "quiz_keywords": [
+    "zinc",
+    "oxidation",
+    "rusting"
+  ],
+  "draw": []
+}

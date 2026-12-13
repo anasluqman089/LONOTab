@@ -1,0 +1,12 @@
+{
+  "id": "sci_f4_01_safety",
+  "subject": "Science",
+  "topic": "F4 Ch1: Safety Measures in Laboratory",
+  "formula": "PPE: Goggles, Lab Coat, Gloves\nFume Chamber: Toxic/volatile gas\nBiological Waste: Autoclave 121C",
+  "audio": "/audio/sci_f4_01_safety.wav",
+  "quiz_keywords": [
+    "fume chamber",
+    "autoclave"
+  ],
+  "draw": []
+}

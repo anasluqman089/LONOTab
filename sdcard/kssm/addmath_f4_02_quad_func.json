@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_02_quad_func",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch2: Quadratic Functions & Discriminant",
+  "formula": "b^2 - 4ac > 0 : 2 distinct roots\nb^2 - 4ac = 0 : 2 equal roots\nb^2 - 4ac < 0 : No real roots",
+  "audio": "/audio/addmath_f4_02_quad_func.wav",
+  "quiz_keywords": [
+    "discriminant",
+    "vertex"
+  ],
+  "draw": []
+}

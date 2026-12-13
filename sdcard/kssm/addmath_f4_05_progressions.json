@@ -1,0 +1,13 @@
+{
+  "id": "addmath_f4_05_progressions",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch5: Progressions (AP & GP)",
+  "formula": "AP: Tn = a + (n-1)d | Sn = n/2[2a+(n-1)d]\nGP: Tn = a*r^(n-1) | S_inf = a / (1 - r)",
+  "audio": "/audio/addmath_f4_05_progressions.wav",
+  "quiz_keywords": [
+    "common difference",
+    "common ratio",
+    "infinity"
+  ],
+  "draw": []
+}

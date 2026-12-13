@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_10_index_num",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch10: Index Numbers",
+  "formula": "Price Index I = (P1 / P0) * 100\nComposite Index I_bar = Sum(W * I) / Sum(W)",
+  "audio": "/audio/addmath_f4_10_index_num.wav",
+  "quiz_keywords": [
+    "100",
+    "composite"
+  ],
+  "draw": []
+}

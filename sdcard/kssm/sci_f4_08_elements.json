@@ -1,0 +1,13 @@
+{
+  "id": "sci_f4_08_elements",
+  "subject": "Science",
+  "topic": "F4 Ch8: Elements and Substances",
+  "formula": "Proton Number Z = Number of Protons\nNucleon Number A = Protons + Neutrons\nIsotopes: Same protons, diff neutrons",
+  "audio": "/audio/sci_f4_08_elements.wav",
+  "quiz_keywords": [
+    "protons",
+    "neutrons",
+    "isotopes"
+  ],
+  "draw": []
+}

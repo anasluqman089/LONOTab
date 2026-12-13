@@ -1,0 +1,12 @@
+{
+  "id": "bio_f4_11_immunity",
+  "subject": "Biology",
+  "topic": "F4 Ch11: Immunity in Humans",
+  "formula": "Active Immunity: Body makes own antibodies\n(Natural: Infection | Artificial: Vaccine)\nPassive: Receives ready antibodies (Antiserum)",
+  "audio": "/audio/bio_f4_11_immunity.wav",
+  "quiz_keywords": [
+    "vaccine",
+    "antibodies"
+  ],
+  "draw": []
+}

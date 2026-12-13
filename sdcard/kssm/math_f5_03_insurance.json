@@ -1,0 +1,12 @@
+{
+  "id": "math_f5_03_insurance",
+  "subject": "Mathematics",
+  "topic": "F5 Ch3: Consumer Math (Insurance)",
+  "formula": "Co-insurance Penalty:\nComp = (Insured / Required) * Loss - Deductible",
+  "audio": "/audio/math_f5_03_insurance.wav",
+  "quiz_keywords": [
+    "deductible",
+    "loss"
+  ],
+  "draw": []
+}

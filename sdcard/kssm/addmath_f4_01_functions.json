@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_01_functions",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch1: Functions & Inverse Functions",
+  "formula": "Composite: gf(x) = g(f(x))\nInverse: If f(x) = y, then f^-1(y) = x\nNote: f(f^-1(x)) = x",
+  "audio": "/audio/addmath_f4_01_functions.wav",
+  "quiz_keywords": [
+    "composite",
+    "inverse"
+  ],
+  "draw": []
+}

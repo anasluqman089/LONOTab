@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_08_vectors",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch8: Vectors",
+  "formula": "r = xi + yj -> |r| = sqrt(x^2 + y^2)\nUnit Vector r_hat = r / |r|\nParallel Vectors: u = k * v",
+  "audio": "/audio/addmath_f4_08_vectors.wav",
+  "quiz_keywords": [
+    "magnitude",
+    "unit vector"
+  ],
+  "draw": []
+}

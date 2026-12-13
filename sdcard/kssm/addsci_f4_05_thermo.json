@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f4_05_thermo",
+  "subject": "Additional Science",
+  "topic": "F4 Ch5: Chemical Thermodynamics",
+  "formula": "Q = m * c * theta\nDelta H = -Q / n\nExothermic: Heat released (-Delta H)",
+  "audio": "/audio/addsci_f4_05_thermo.wav",
+  "quiz_keywords": [
+    "exothermic",
+    "endothermic"
+  ],
+  "draw": []
+}

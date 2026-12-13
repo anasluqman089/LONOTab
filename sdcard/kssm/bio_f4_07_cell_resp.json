@@ -1,0 +1,13 @@
+{
+  "id": "bio_f4_07_cell_resp",
+  "subject": "Biology",
+  "topic": "F4 Ch7: Cellular Respiration",
+  "formula": "Aerobic: Glucose + O2 -> CO2 + H2O + 38 ATP\nAnaerobic Muscle: Glucose -> Lactic Acid + 2 ATP\nYeast: Glucose -> Ethanol + CO2 + 2 ATP",
+  "audio": "/audio/bio_f4_07_cell_resp.wav",
+  "quiz_keywords": [
+    "38",
+    "lactic acid",
+    "ethanol"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "phys_f4_05_waves",
+  "subject": "Physics",
+  "topic": "F4 Ch5: Waves",
+  "formula": "v = f * lambda | f = 1 / T\nConstructive Interference: Antinode\nDestructive Interference: Node",
+  "audio": "/audio/phys_f4_05_waves.wav",
+  "quiz_keywords": [
+    "wavelength",
+    "diffraction"
+  ],
+  "draw": []
+}

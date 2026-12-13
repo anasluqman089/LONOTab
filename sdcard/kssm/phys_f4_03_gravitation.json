@@ -1,0 +1,12 @@
+{
+  "id": "phys_f4_03_gravitation",
+  "subject": "Physics",
+  "topic": "F4 Ch3: Gravitation",
+  "formula": "F = G*M*m / r^2 | g = G*M / r^2\nOrbital Speed v = sqrt(G*M / r)\nEscape Speed v = sqrt(2*G*M / r)",
+  "audio": "/audio/phys_f4_03_gravitation.wav",
+  "quiz_keywords": [
+    "r squared",
+    "escape"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f4_09_triangles",
+  "subject": "Additional Mathematics",
+  "topic": "F4 Ch9: Solution of Triangles",
+  "formula": "Sine Rule: a/sinA = b/sinB = c/sinC\nCosine Rule: a^2 = b^2 + c^2 - 2bc*cosA\nArea = 0.5 * a * b * sinC",
+  "audio": "/audio/addmath_f4_09_triangles.wav",
+  "quiz_keywords": [
+    "sine rule",
+    "cosine rule"
+  ],
+  "draw": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sci_f5_02_nutrition",
+  "subject": "Science",
+  "topic": "F5 Ch2: Nutrition & Food Technology",
+  "formula": "Calorific Value: Carb=17, Protein=17,\nFat=37 kJ/g\nHaber Process: N2 + 3H2 <-> 2NH3",
+  "audio": "/audio/sci_f5_02_nutrition.wav",
+  "quiz_keywords": [
+    "37",
+    "haber"
+  ],
+  "draw": []
+}

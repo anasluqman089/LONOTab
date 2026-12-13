@@ -1,0 +1,52 @@
+{
+  "id": "bio_f4_02_cell",
+  "subject": "Biology",
+  "topic": "F4 Ch2: Cell Biology & Organisation",
+  "formula": "Nucleus: Controls cell | Mitochondria: ATP\nChloroplast: Photosynthesis | Ribosome: Protein\nHierarchy: Cell -> Tissue -> Organ -> System",
+  "audio": "/audio/bio_f4_02_cell.wav",
+  "quiz_keywords": [
+    "mitochondria",
+    "ribosome",
+    "nucleus"
+  ],
+  "draw": [
+    {
+      "cmd": "rect",
+      "x": 490,
+      "y": 110,
+      "w": 260,
+      "h": 180
+    },
+    {
+      "cmd": "rect",
+      "x": 502,
+      "y": 122,
+      "w": 236,
+      "h": 156
+    },
+    {
+      "cmd": "circle",
+      "x": 560,
+      "y": 195,
+      "r": 28
+    },
+    {
+      "cmd": "label",
+      "x": 530,
+      "y": 240,
+      "text": "Nucleus"
+    },
+    {
+      "cmd": "circle",
+      "x": 665,
+      "y": 165,
+      "r": 16
+    },
+    {
+      "cmd": "label",
+      "x": 625,
+      "y": 198,
+      "text": "Mitochondria"
+    }
+  ]
+}

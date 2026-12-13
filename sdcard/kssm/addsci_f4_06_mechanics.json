@@ -1,0 +1,12 @@
+{
+  "id": "addsci_f4_06_mechanics",
+  "subject": "Additional Science",
+  "topic": "F4 Ch6: Newtonian Mechanics",
+  "formula": "F = m * a | p = m * v\nConservation: m1u1 + m2u2 = m1v1 + m2v2",
+  "audio": "/audio/addsci_f4_06_mechanics.wav",
+  "quiz_keywords": [
+    "momentum",
+    "conservation"
+  ],
+  "draw": []
+}

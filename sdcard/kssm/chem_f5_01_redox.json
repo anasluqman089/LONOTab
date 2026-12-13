@@ -1,0 +1,12 @@
+{
+  "id": "chem_f5_01_redox",
+  "subject": "Chemistry",
+  "topic": "F5 Ch1: Redox Equilibrium",
+  "formula": "Oxidation: +O, -H, -e-, +Ox.No\nReduction: -O, +H, +e-, -Ox.No\nE0_cell = E0_cathode - E0_anode",
+  "audio": "/audio/chem_f5_01_redox.wav",
+  "quiz_keywords": [
+    "oxidation number",
+    "electrons"
+  ],
+  "draw": []
+}

@@ -1,0 +1,29 @@
+[
+  {"id": "phys_f4_01_measure", "subject": "Physics", "topic": "F4 Ch1: Measurement", "formula": "Scalar: Magnitude only (Mass, Speed)\nVector: Magnitude + Direction (Force)\nPeriod T = 1 / f", "speech": "Form 4 Chapter 1 Measurement. Scalar quantities have magnitude only, while vector quantities have both magnitude and direction.", "quiz_keywords": ["scalar", "vector"]},
+  {
+    "id": "phys_f4_02_motion1",
+    "subject": "Physics",
+    "topic": "F4 Ch2: Force and Motion I",
+    "formula": "v = u + at | s = ut + 0.5at^2\nv^2 = u^2 + 2as | F = ma\nImpulse Ft = mv - mu",
+    "speech": "Form 4 Chapter 2 Force and Motion 1. Net force F equals mass times acceleration, and impulse F t equals change in momentum m v minus m u.",
+    "quiz_keywords": ["m a", "impulse"],
+    "draw": [
+      {"cmd": "line",  "x1": 470, "y1": 250, "x2": 760, "y2": 250},
+      {"cmd": "rect",  "x": 570, "y": 180, "w": 90, "h": 70},
+      {"cmd": "label", "x": 598, "y": 220, "text": "m"},
+      {"cmd": "arrow", "x1": 660, "y1": 215, "x2": 745, "y2": 215},
+      {"cmd": "label", "x": 675, "y": 205, "text": "F = ma"}
+    ]
+  },
+  {"id": "phys_f4_03_gravitation", "subject": "Physics", "topic": "F4 Ch3: Gravitation", "formula": "F = G*M*m / r^2 | g = G*M / r^2\nOrbital Speed v = sqrt(G*M / r)\nEscape Speed v = sqrt(2*G*M / r)", "speech": "Form 4 Chapter 3 Gravitation. Universal gravitational force F equals G M m over r squared. Escape velocity is the square root of 2 G M over r.", "quiz_keywords": ["r squared", "escape"]},
+  {"id": "phys_f4_04_heat", "subject": "Physics", "topic": "F4 Ch4: Heat & Gas Laws", "formula": "Q = m*c*theta | Q = m*l\nBoyle: P1V1 = P2V2 | Charles: V1/T1 = V2/T2\nGay-Lussac: P1/T1 = P2/T2 (T in Kelvin)", "speech": "Form 4 Chapter 4 Heat. Specific heat uses Q equals m c theta, latent heat uses Q equals m l, and gas laws always use absolute temperature in Kelvin.", "quiz_keywords": ["kelvin", "m c theta"]},
+  {"id": "phys_f4_05_waves", "subject": "Physics", "topic": "F4 Ch5: Waves", "formula": "v = f * lambda | f = 1 / T\nConstructive Interference: Antinode\nDestructive Interference: Node", "speech": "Form 4 Chapter 5 Waves. Wave speed v equals frequency f times wavelength lambda. Diffraction spreads waves wider when passing through a narrow gap.", "quiz_keywords": ["wavelength", "diffraction"]},
+  {"id": "phys_f4_06_optics", "subject": "Physics", "topic": "F4 Ch6: Light and Optics", "formula": "Snell's Law: n = sin(i) / sin(r)\nn = c / v = 1 / sin(c)\nThin Lens: 1/f = 1/u + 1/v", "speech": "Form 4 Chapter 6 Light and Optics. Refractive index n equals sine i divided by sine r, or 1 divided by sine of the critical angle.", "quiz_keywords": ["snell", "critical angle"]},
+  {"id": "phys_f5_01_motion2", "subject": "Physics", "topic": "F5 Ch1: Force and Motion II (Elasticity)", "formula": "Hooke's Law: F = k * x\nElastic PE = 0.5 * F * x = 0.5 * k * x^2\nEquilibrium: Net Force = 0", "speech": "Form 5 Chapter 1 Force and Motion 2. Hooke's law states spring force F equals spring constant k times extension x, and elastic potential energy is half k x squared.", "quiz_keywords": ["hooke", "k x"]},
+  {"id": "phys_f5_02_pressure", "subject": "Physics", "topic": "F5 Ch2: Pressure (Liquid & Buoyancy)", "formula": "Liquid Pressure: P = h * rho * g\nPascal: F1 / A1 = F2 / A2\nBuoyant Force: Fb = rho * V * g", "speech": "Form 5 Chapter 2 Pressure. Liquid pressure P equals depth h times density rho times g. Archimedes principle states buoyant force equals weight of fluid displaced.", "quiz_keywords": ["rho", "archimedes"]},
+  {"id": "phys_f5_03_electricity", "subject": "Physics", "topic": "F5 Ch3: Electricity", "formula": "V = I * R | Q = I * t | E = V * Q\nEMF: E = I*(R + r) = V + I*r\nPower: P = V*I = I^2*R = V^2/R", "speech": "Form 5 Chapter 3 Electricity. Electromotive force E equals terminal voltage V plus I times internal resistance r.", "quiz_keywords": ["internal resistance", "ohm"]},
+  {"id": "phys_f5_04_electromag", "subject": "Physics", "topic": "F5 Ch4: Electromagnetism", "formula": "Fleming Left-Hand Rule: Motor (Force)\nFleming Right-Hand Rule: Generator (Current)\nTransformer: Vs / Vp = Ns / Np", "speech": "Form 5 Chapter 4 Electromagnetism. Use Fleming's Left-Hand Rule for electric motors and Right-Hand Rule for induced current in generators.", "quiz_keywords": ["left hand", "right hand", "transformer"]},
+  {"id": "phys_f5_05_electronics", "subject": "Physics", "topic": "F5 Ch5: Electronics", "formula": "Diode: Forward-biased conducts (Rectifier)\nNPN Transistor: Ic = beta * Ib\nLogic Gates: AND, OR, NOT, NAND, NOR", "speech": "Form 5 Chapter 5 Electronics. A semiconductor diode allows current in one direction for rectification, while a transistor acts as a current amplifier or automatic switch.", "quiz_keywords": ["diode", "transistor"]},
+  {"id": "phys_f5_06_nuclear", "subject": "Physics", "topic": "F5 Ch6: Nuclear Physics", "formula": "Half-life: N = N0 * (0.5)^n\nMass-Energy: E = m * c^2\nAlpha (He-4), Beta (e-), Gamma (EM wave)", "speech": "Form 5 Chapter 6 Nuclear Physics. Nuclear energy released equals mass defect m times speed of light c squared.", "quiz_keywords": ["half life", "c squared"]},
+  {"id": "phys_f5_07_quantum", "subject": "Physics", "topic": "F5 Ch7: Quantum Physics", "formula": "Photon Energy: E = h * f = (h * c)/lambda\nde Broglie: lambda = h / (m * v)\nPhotoelectric: h*f = W + 0.5*m*v_max^2", "speech": "Form 5 Chapter 7 Quantum Physics. Photon energy E equals Planck's constant h times frequency f. Photoelectric emission occurs when photon energy exceeds the metal work function W.", "quiz_keywords": ["planck", "work function"]}
+]

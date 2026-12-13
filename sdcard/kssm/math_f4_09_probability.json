@@ -1,0 +1,12 @@
+{
+  "id": "math_f4_09_probability",
+  "subject": "Mathematics",
+  "topic": "F4 Ch9: Probability of Combined Events",
+  "formula": "Independent: P(A n B) = P(A) * P(B)\nMutually Exclusive:\nP(A u B) = P(A) + P(B)",
+  "audio": "/audio/math_f4_09_probability.wav",
+  "quiz_keywords": [
+    "multiply",
+    "add"
+  ],
+  "draw": []
+}

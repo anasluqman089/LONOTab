@@ -1,0 +1,12 @@
+{
+  "id": "sci_f5_09_space",
+  "subject": "Science",
+  "topic": "F5 Ch9: Space Technology",
+  "formula": "LEO: 180-2000 km | GEO: 35,786 km\nGPS uses Medium Earth Orbit (MEO)\nEscape Velocity Earth = 11.2 km/s",
+  "audio": "/audio/sci_f5_09_space.wav",
+  "quiz_keywords": [
+    "geostationary",
+    "gps"
+  ],
+  "draw": []
+}

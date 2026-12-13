@@ -1,0 +1,12 @@
+{
+  "id": "chem_f4_07_rate",
+  "subject": "Chemistry",
+  "topic": "F4 Ch7: Rate of Reaction",
+  "formula": "Rate = Delta Quantity / Time\nFactors: Size, Concentration, Temp,\nCatalyst (lowers Ea), Pressure",
+  "audio": "/audio/chem_f4_07_rate.wav",
+  "quiz_keywords": [
+    "activation energy",
+    "catalyst"
+  ],
+  "draw": []
+}

@@ -1,0 +1,34 @@
+[
+  {"id": "chem_f4_01_intro", "subject": "Chemistry", "topic": "F4 Ch1: Introduction to Chemistry", "formula": "Scientific Method:\nObservation -> Hypothesis -> Variables ->\nExperiment -> Data -> Conclusion", "speech": "Form 4 Chapter 1 Introduction to Chemistry. Always identify manipulated, responding, and constant variables before designing an experiment.", "quiz_keywords": ["variables", "hypothesis"]},
+  {"id": "chem_f4_02_atom", "subject": "Chemistry", "topic": "F4 Ch2: Matter and Atomic Structure", "formula": "Nucleon A = Protons + Neutrons\nElectron Shell Max: 2 . 8 . 8 . 2\nValence e- = Outer shell electrons", "speech": "Form 4 Chapter 2 Atomic Structure. Electrons fill shells in order 2, 8, 8, 2. Valence electrons determine the chemical properties and group of an element.", "quiz_keywords": ["valence", "nucleon"]},
+  {"id": "chem_f4_03_mole", "subject": "Chemistry", "topic": "F4 Ch3: Mole Concept, Formulae & Equations", "formula": "n = Mass/Mr | n = Particles/(6.02e23)\nn = Volume / 24 dm^3 (RTP)\n(22.4 dm^3 at STP)", "speech": "Form 4 Chapter 3 Mole Concept. One mole of any gas occupies 24 decimeters cubed at room temperature and pressure, or 22.4 decimeters cubed at STP.", "quiz_keywords": ["24", "avogadro", "molar mass"]},
+  {"id": "chem_f4_04_periodic", "subject": "Chemistry", "topic": "F4 Ch4: Periodic Table of Elements", "formula": "Group 1 (Alkali): Reactivity INCREASES down\nGroup 17 (Halogens): Reactivity DECREASES down\nPeriod 3: Atomic radius DECREASES across", "speech": "Form 4 Chapter 4 Periodic Table. Going down Group 1 alkali metals, reactivity increases because the valence electron is further from the nucleus and lost more easily.", "quiz_keywords": ["group 1", "group 17", "radius"]},
+  {
+    "id": "chem_f4_05_bonds",
+    "subject": "Chemistry",
+    "topic": "F4 Ch5: Chemical Bonds (Ionic & Covalent)",
+    "formula": "Ionic: Metal transfers e- to Non-metal\nCovalent: Non-metals share e- pairs\nEx: CO2 double bond (O = C = O)",
+    "speech": "Form 4 Chapter 5 Chemical Bonds. Ionic bonds form by electron transfer between metals and non-metals, while covalent bonds form by sharing electrons between non-metals.",
+    "quiz_keywords": ["transfer", "share", "ionic"],
+    "draw": [
+      {"cmd": "circle", "x": 530, "y": 200, "r": 26},
+      {"cmd": "label",  "x": 524, "y": 205, "text": "O"},
+      {"cmd": "line",   "x1": 556, "y1": 194, "x2": 594, "y2": 194},
+      {"cmd": "line",   "x1": 556, "y1": 206, "x2": 594, "y2": 206},
+      {"cmd": "circle", "x": 620, "y": 200, "r": 26},
+      {"cmd": "label",  "x": 614, "y": 205, "text": "C"},
+      {"cmd": "line",   "x1": 646, "y1": 194, "x2": 684, "y2": 194},
+      {"cmd": "line",   "x1": 646, "y1": 206, "x2": 684, "y2": 206},
+      {"cmd": "circle", "x": 710, "y": 200, "r": 26},
+      {"cmd": "label",  "x": 704, "y": 205, "text": "O"}
+    ]
+  },
+  {"id": "chem_f4_06_acids", "subject": "Chemistry", "topic": "F4 Ch6: Acids, Bases and Salts", "formula": "pH = -log10[H+] | n = M*V / 1000\nTitration: (Ma * Va) / (Mb * Vb) = a / b\nInsoluble Salt: Double Decomposition", "speech": "Form 4 Chapter 6 Acids, Bases and Salts. Use M a V a over M b V b equals mole ratio a over b for acid-base titration calculations.", "quiz_keywords": ["titration", "p h"]},
+  {"id": "chem_f4_07_rate", "subject": "Chemistry", "topic": "F4 Ch7: Rate of Reaction", "formula": "Rate = Delta Quantity / Time\nFactors: Size, Concentration, Temp,\nCatalyst (lowers Ea), Pressure", "speech": "Form 4 Chapter 7 Rate of Reaction. A catalyst provides an alternative reaction pathway with lower activation energy without being consumed.", "quiz_keywords": ["activation energy", "catalyst"]},
+  {"id": "chem_f4_08_manufactured", "subject": "Chemistry", "topic": "F4 Ch8: Manufactured Substances in Industry", "formula": "Haber (Ammonia): Fe catalyst, 450C, 200atm\nContact (H2SO4): V2O5 catalyst, 450C, 1atm", "speech": "Form 4 Chapter 8 Manufactured Substances. Haber process makes ammonia using an iron catalyst, while Contact process makes sulfuric acid using vanadium 5 oxide.", "quiz_keywords": ["haber", "contact", "iron"]},
+  {"id": "chem_f5_01_redox", "subject": "Chemistry", "topic": "F5 Ch1: Redox Equilibrium", "formula": "Oxidation: +O, -H, -e-, +Ox.No\nReduction: -O, +H, +e-, -Ox.No\nE0_cell = E0_cathode - E0_anode", "speech": "Form 5 Chapter 1 Redox Equilibrium. Oxidation is loss of electrons or increase in oxidation number. Standard cell potential equals E0 cathode minus E0 anode.", "quiz_keywords": ["oxidation number", "electrons"]},
+  {"id": "chem_f5_02_carbon", "subject": "Chemistry", "topic": "F5 Ch2: Carbon Compounds (Homologous Series)", "formula": "Alkane: CnH(2n+2) | Alkene: CnH2n\nAlcohol: CnH(2n+1)OH\nCarboxylic Acid: CnH(2n+1)COOH", "speech": "Form 5 Chapter 2 Carbon Compounds. Alkanes are saturated hydrocarbons with single bonds, while alkenes are unsaturated with carbon-carbon double bonds.", "quiz_keywords": ["alkane", "alkene", "alcohol"]},
+  {"id": "chem_f5_03_thermo", "subject": "Chemistry", "topic": "F5 Ch3: Thermochemistry", "formula": "Q = m * c * theta\nDelta H = -Q / n (kJ/mol)\n(-Delta H = Exothermic, +Delta H = Endothermic)", "speech": "Form 5 Chapter 3 Thermochemistry. Heat of reaction delta H equals Q divided by moles n, with a negative sign for exothermic reactions.", "quiz_keywords": ["exothermic", "q over n"]},
+  {"id": "chem_f5_04_polymer", "subject": "Chemistry", "topic": "F5 Ch4: Polymer", "formula": "Addition Polymerization: Ethene -> Polythene\nVulcanization: Natural rubber + Sulfur\n(Forms cross-links, stronger & elastic)", "speech": "Form 5 Chapter 4 Polymer. Vulcanization heats natural rubber with sulfur to form sulfur cross-links between polymer chains, increasing elasticity and heat resistance.", "quiz_keywords": ["vulcanization", "sulfur"]},
+  {"id": "chem_f5_05_consumer", "subject": "Chemistry", "topic": "F5 Ch5: Consumer and Industrial Chemistry", "formula": "Soap: Hydrophilic head + Hydrophobic tail\nDetergent: Effective in hard water (Ca2+/Mg2+)\nNanotechnology: 1 nm = 10^-9 m", "speech": "Form 5 Chapter 5 Consumer Chemistry. Detergents clean effectively in hard water because they do not form insoluble scum with calcium or magnesium ions.", "quiz_keywords": ["hard water", "scum"]}
+]

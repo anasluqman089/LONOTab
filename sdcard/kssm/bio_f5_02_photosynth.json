@@ -1,0 +1,12 @@
+{
+  "id": "bio_f5_02_photosynth",
+  "subject": "Biology",
+  "topic": "F5 Ch2: Leaf Structure & Photosynthesis",
+  "formula": "6CO2 + 6H2O -> C6H12O6 + 6O2\nLight-Dependent: Thylakoid (Photolysis)\nLight-Independent: Stroma (Calvin Cycle)",
+  "audio": "/audio/bio_f5_02_photosynth.wav",
+  "quiz_keywords": [
+    "thylakoid",
+    "stroma"
+  ],
+  "draw": []
+}

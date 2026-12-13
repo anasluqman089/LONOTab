@@ -1,0 +1,12 @@
+{
+  "id": "sci_f4_03_health",
+  "subject": "Science",
+  "topic": "F4 Ch3: Measuring Body Health (BMI & BP)",
+  "formula": "BMI = Mass (kg) / [Height (m)]^2\nNormal BP: 120 / 80 mmHg\n(Systolic / Diastolic)",
+  "audio": "/audio/sci_f4_03_health.wav",
+  "quiz_keywords": [
+    "height squared",
+    "120 over 80"
+  ],
+  "draw": []
+}

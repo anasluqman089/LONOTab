@@ -1,0 +1,13 @@
+{
+  "id": "chem_f4_04_periodic",
+  "subject": "Chemistry",
+  "topic": "F4 Ch4: Periodic Table of Elements",
+  "formula": "Group 1 (Alkali): Reactivity INCREASES down\nGroup 17 (Halogens): Reactivity DECREASES down\nPeriod 3: Atomic radius DECREASES across",
+  "audio": "/audio/chem_f4_04_periodic.wav",
+  "quiz_keywords": [
+    "group 1",
+    "group 17",
+    "radius"
+  ],
+  "draw": []
+}

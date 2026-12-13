@@ -1,0 +1,13 @@
+{
+  "id": "sci_f4_05_genetics",
+  "subject": "Science",
+  "topic": "F4 Ch5: Genetics (Mitosis & Meiosis)",
+  "formula": "Mitosis: 2 identical diploid cells (2n)\nMeiosis: 4 haploid gametes (n)\nDown Syndrome: Extra Chromosome 21",
+  "audio": "/audio/sci_f4_05_genetics.wav",
+  "quiz_keywords": [
+    "mitosis",
+    "meiosis",
+    "gametes"
+  ],
+  "draw": []
+}

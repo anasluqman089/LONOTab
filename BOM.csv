@@ -1,0 +1,48 @@
+Name,Quantity,Unit Price (RM),Total Price (RM),Designators,Buy Link
+"ESP32-S3-WROOM-2-N32R16V (WiFi/BLE Module 32MB Flash 16MB PSRAM)",2,36.00,72.00,"U3, U7",https://digikey.my
+"BQ24075RGTT (1.5A LiPo Battery Charger IC VQFN-16)",2,11.50,23.00,U5,https://digikey.my
+"TPS63061DSCT (3.3V Buck-Boost Converter IC WSON-10)",2,11.00,22.00,U6,https://digikey.my
+"MAX17048G+T10 (1S LiPo Fuel Gauge IC TDFN-8)",2,9.50,19.00,U12,https://digikey.my
+"MAX98357AETE+T (I2S 3W Class-D Audio Amplifier TQFN-16)",2,10.50,21.00,U1,https://digikey.my
+"ICS-43434 (Bottom-Port I2S MEMS Microphone LGA-6)",2,11.50,23.00,MK1,https://digikey.my
+"USBLC6-2SC6 (USB 2.0 ESD Protection Array SOT-23-6)",2,2.20,4.40,U4,https://digikey.my
+"FH12-24S-0.5SH(55) (24-Pin 0.5mm Bottom-Contact FPC Socket)",2,6.50,13.00,J2,https://digikey.my
+"S2B-PH-SM4-TB(LF)(SN) (2-Pin 2.0mm Horizontal JST-PH Header)",3,1.80,5.40,"J3, J4",https://digikey.my
+"SM10B-SRSS-TB(LF)(SN) (10-Pin 1.0mm Horizontal JST-SH Header)",3,3.20,9.60,"J6, J7",https://digikey.my
+"DM3AT-SF-PEJM5 (Push-Push MicroSD Card Socket)",2,6.80,13.60,J5,https://digikey.my
+"12401832E402A (16-Pin USB Type-C Horizontal SMD Receptacle)",2,5.50,11.00,J1,https://digikey.my
+"NLV32T-100J-EFD (10uH 1210 SMD Power Inductor)",2,2.40,4.80,L1,https://digikey.my
+"XAL4020-102MEB (1uH >3A 4.0x4.0mm Shielded Inductor)",2,5.80,11.60,L2,https://digikey.my
+"PCM12SMTR (SPDT Horizontal SMD Power Slide Switch)",2,3.50,7.00,SW15,https://digikey.my
+"RS-282G05A3-SM RT (2-Pin 3.5x6.0mm SMD Tactile Switch)",3,2.20,6.60,"SW1, SW2",https://digikey.my
+"1655 / WS2812B 5050 (Addressable RGB LED)",10,2.50,25.00,"D4-D11",https://digikey.my
+"CL10B104KB8NNNC (100nF 50V X7R 0603 Capacitor)",20,0.15,3.00,"C1, C4, C7, C18-C21, C27, C29, C30, C34, C36-C38",https://digikey.my
+"CL10B105KB8NNNC (1uF 50V X7R 0603 Capacitor)",12,0.45,5.40,"C6, C10-C17, C24, C33",https://digikey.my
+"CL21A226MAYNNNE (22uF 25V X5R 0805 Capacitor)",6,0.85,5.10,"C5, C31, C32, C35",https://digikey.my
+"CL21B475KAFNNNE (4.7uF 25V X7R 0805 Capacitor)",6,0.55,3.30,"C8, C9, C25, C26",https://digikey.my
+"CL21A106KAFNNNE (10uF 25V X5R 0805 Capacitor)",4,0.60,2.40,"C23, C28",https://digikey.my
+"CL10A106KP8NNNC (10uF 10V X5R 0603 Capacitor)",4,0.45,1.80,"C39, C40",https://digikey.my
+"RC0603FR-0710KL (10k Ohm 1% 0603 Resistor)",20,0.12,2.40,"R5, R6, R10, R16, R20, R21, R24, R27, R28, R33-R35",https://digikey.my
+"RC0603FR-07100KL (100k Ohm 1% 0603 Resistor)",6,0.12,0.72,"R7, R23, R30",https://digikey.my
+"RC0603FR-071KL (1k Ohm 1% 0603 Resistor)",6,0.12,0.72,"R17, R29, R31, R32",https://digikey.my
+"RC0603FR-07100RL (100 Ohm 1% 0603 Resistor)",6,0.12,0.72,"R18, R19, R25, R26",https://digikey.my
+"RC0603FR-0722RL (22 Ohm 1% 0603 Resistor)",5,0.12,0.60,"R3, R4, R22",https://digikey.my
+"RC0603FR-075K1L (5.1k Ohm 1% 0603 Resistor)",4,0.12,0.48,"R1, R2",https://digikey.my
+"RC0603FR-074K7L (4.7k Ohm 1% 0603 Resistor)",4,0.12,0.48,"R12, R13",https://digikey.my
+"RC0603FR-0733RL (33 Ohm 1% 0603 Resistor)",4,0.12,0.48,"R36, R37",https://digikey.my
+"RC0603FR-07330RL (330 Ohm 1% 0603 Resistor)",3,0.12,0.36,R11,https://digikey.my
+"RC0603FR-0710RL (10 Ohm 1% 0603 Resistor)",3,0.12,0.36,R8,https://digikey.my
+"RC0603FR-073R3L (3.3 Ohm 1% 0603 Resistor)",3,0.12,0.36,R9,https://digikey.my
+"RC0603FR-071K1L (1.1k Ohm 1% 0603 Resistor)",3,0.12,0.36,R14,https://digikey.my
+"RC0603FR-071K8L (1.8k Ohm 1% 0603 Resistor)",3,0.12,0.36,R15,https://digikey.my
+"MBR0530T1G (0.5A 30V Schottky Diode SOD-123)",5,0.80,4.00,"D1, D2, D3",https://digikey.my
+"AO3400A (30V 5.7A N-Channel MOSFET SOT-23)",3,0.90,2.70,Q1,https://digikey.my
+"LTST-C170KSKT (Yellow/Amber 0805 Status LED)",2,0.65,1.30,D14,https://digikey.my
+"LTST-C170KRKT (Red 0805 Status LED)",2,0.65,1.30,D15,https://digikey.my
+"LTST-C170KGKT (Green 0805 Status LED)",3,0.70,2.10,"D16, D17",https://digikey.my
+"Waveshare 4.26-inch Raw E-Paper Display (800x480 GDEQ0426T82)",1,115.00,115.00,Display,https://waveshare.com
+"3.7V 2000mAh 804050 LiPo Pouch Battery (JST-PH 2.0mm)",1,18.00,18.00,Battery,https://shopee.com.my
+"4 Ohm 3W Enclosed Mini Speaker (31x28x15mm JST-PH 2.0mm)",1,10.30,10.30,Speaker,https://shopee.com.my
+"Cherry MX Mechanical Key Switches + Keycaps",3,2.50,7.50,"SW3, SW4, SW5",https://shopee.com.my
+"10-Pin 1-to-1 1.0mm JST-SH Jumper Cable (A10SR10SR30K152B)",1,4.00,4.00,"J6-J7 Cable",https://digikey.my
+"4-Layer Custom PCB (5 pcs) + Frameless Solder Stencil",1,85.00,85.00,Left & Right PCB,https://jlcpcb.com

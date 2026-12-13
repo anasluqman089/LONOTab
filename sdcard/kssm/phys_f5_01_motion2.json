@@ -1,0 +1,12 @@
+{
+  "id": "phys_f5_01_motion2",
+  "subject": "Physics",
+  "topic": "F5 Ch1: Force and Motion II (Elasticity)",
+  "formula": "Hooke's Law: F = k * x\nElastic PE = 0.5 * F * x = 0.5 * k * x^2\nEquilibrium: Net Force = 0",
+  "audio": "/audio/phys_f5_01_motion2.wav",
+  "quiz_keywords": [
+    "hooke",
+    "k x"
+  ],
+  "draw": []
+}

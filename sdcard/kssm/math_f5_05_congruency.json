@@ -1,0 +1,12 @@
+{
+  "id": "math_f5_05_congruency",
+  "subject": "Mathematics",
+  "topic": "F5 Ch5: Congruency, Enlargement & Transformations",
+  "formula": "Scale Factor k = Image Length / Object Length\nArea of Image = k^2 * Area of Object",
+  "audio": "/audio/math_f5_05_congruency.wav",
+  "quiz_keywords": [
+    "k squared",
+    "scale factor"
+  ],
+  "draw": []
+}

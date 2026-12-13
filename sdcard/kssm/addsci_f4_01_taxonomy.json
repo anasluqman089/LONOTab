@@ -1,0 +1,13 @@
+{
+  "id": "addsci_f4_01_taxonomy",
+  "subject": "Additional Science",
+  "topic": "F4 Ch1: Evolution & Taxonomy",
+  "formula": "Hierarchy: Domain -> Kingdom -> Phylum ->\nClass -> Order -> Family -> Genus -> Species\nBinomial: Genus species (Italicized)",
+  "audio": "/audio/addsci_f4_01_taxonomy.wav",
+  "quiz_keywords": [
+    "binomial",
+    "genus",
+    "species"
+  ],
+  "draw": []
+}

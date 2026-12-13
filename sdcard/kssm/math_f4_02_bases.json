@@ -1,0 +1,12 @@
+{
+  "id": "math_f4_02_bases",
+  "subject": "Mathematics",
+  "topic": "F4 Ch2: Number Bases",
+  "formula": "Convert Base 2 to Base 10:\n1011_2 = 1(2^3) + 0(2^2) + 1(2^1) + 1(2^0)\n= 8 + 0 + 2 + 1 = 11_10",
+  "audio": "/audio/math_f4_02_bases.wav",
+  "quiz_keywords": [
+    "11",
+    "base 10"
+  ],
+  "draw": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sci_f4_09_industry_chem",
+  "subject": "Science",
+  "topic": "F4 Ch9: Chemicals in Industry (Alloys)",
+  "formula": "Steel: Iron + Carbon (Stronger)\nBronze: Copper + Tin\nBrass: Copper + Zinc",
+  "audio": "/audio/sci_f4_09_industry_chem.wav",
+  "quiz_keywords": [
+    "alloy",
+    "iron",
+    "copper"
+  ],
+  "draw": []
+}

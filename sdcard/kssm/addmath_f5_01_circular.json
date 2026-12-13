@@ -1,0 +1,12 @@
+{
+  "id": "addmath_f5_01_circular",
+  "subject": "Additional Mathematics",
+  "topic": "F5 Ch1: Circular Measure",
+  "formula": "180 deg = pi rad\nArc Length: s = r * theta\nSector Area: A = 0.5 * r^2 * theta",
+  "audio": "/audio/addmath_f5_01_circular.wav",
+  "quiz_keywords": [
+    "radians",
+    "r theta"
+  ],
+  "draw": []
+}

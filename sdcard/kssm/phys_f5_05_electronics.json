@@ -1,0 +1,12 @@
+{
+  "id": "phys_f5_05_electronics",
+  "subject": "Physics",
+  "topic": "F5 Ch5: Electronics",
+  "formula": "Diode: Forward-biased conducts (Rectifier)\nNPN Transistor: Ic = beta * Ib\nLogic Gates: AND, OR, NOT, NAND, NOR",
+  "audio": "/audio/phys_f5_05_electronics.wav",
+  "quiz_keywords": [
+    "diode",
+    "transistor"
+  ],
+  "draw": []
+}
