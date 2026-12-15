@@ -1,48 +1,55 @@
-Name,Quantity,Unit Price (RM),Total Price (RM),Designators,Buy Link
-"ESP32-S3-WROOM-2-N32R16V (WiFi/BLE Module 32MB Flash 16MB PSRAM)",2,36.00,72.00,"U3, U7",https://digikey.my
-"BQ24075RGTT (1.5A LiPo Battery Charger IC VQFN-16)",2,11.50,23.00,U5,https://digikey.my
-"TPS63061DSCT (3.3V Buck-Boost Converter IC WSON-10)",2,11.00,22.00,U6,https://digikey.my
-"MAX17048G+T10 (1S LiPo Fuel Gauge IC TDFN-8)",2,9.50,19.00,U12,https://digikey.my
-"MAX98357AETE+T (I2S 3W Class-D Audio Amplifier TQFN-16)",2,10.50,21.00,U1,https://digikey.my
-"ICS-43434 (Bottom-Port I2S MEMS Microphone LGA-6)",2,11.50,23.00,MK1,https://digikey.my
-"USBLC6-2SC6 (USB 2.0 ESD Protection Array SOT-23-6)",2,2.20,4.40,U4,https://digikey.my
-"FH12-24S-0.5SH(55) (24-Pin 0.5mm Bottom-Contact FPC Socket)",2,6.50,13.00,J2,https://digikey.my
-"S2B-PH-SM4-TB(LF)(SN) (2-Pin 2.0mm Horizontal JST-PH Header)",3,1.80,5.40,"J3, J4",https://digikey.my
-"SM10B-SRSS-TB(LF)(SN) (10-Pin 1.0mm Horizontal JST-SH Header)",3,3.20,9.60,"J6, J7",https://digikey.my
-"DM3AT-SF-PEJM5 (Push-Push MicroSD Card Socket)",2,6.80,13.60,J5,https://digikey.my
-"12401832E402A (16-Pin USB Type-C Horizontal SMD Receptacle)",2,5.50,11.00,J1,https://digikey.my
-"NLV32T-100J-EFD (10uH 1210 SMD Power Inductor)",2,2.40,4.80,L1,https://digikey.my
-"XAL4020-102MEB (1uH >3A 4.0x4.0mm Shielded Inductor)",2,5.80,11.60,L2,https://digikey.my
-"PCM12SMTR (SPDT Horizontal SMD Power Slide Switch)",2,3.50,7.00,SW15,https://digikey.my
-"RS-282G05A3-SM RT (2-Pin 3.5x6.0mm SMD Tactile Switch)",3,2.20,6.60,"SW1, SW2",https://digikey.my
-"1655 / WS2812B 5050 (Addressable RGB LED)",10,2.50,25.00,"D4-D11",https://digikey.my
-"CL10B104KB8NNNC (100nF 50V X7R 0603 Capacitor)",20,0.15,3.00,"C1, C4, C7, C18-C21, C27, C29, C30, C34, C36-C38",https://digikey.my
-"CL10B105KB8NNNC (1uF 50V X7R 0603 Capacitor)",12,0.45,5.40,"C6, C10-C17, C24, C33",https://digikey.my
-"CL21A226MAYNNNE (22uF 25V X5R 0805 Capacitor)",6,0.85,5.10,"C5, C31, C32, C35",https://digikey.my
-"CL21B475KAFNNNE (4.7uF 25V X7R 0805 Capacitor)",6,0.55,3.30,"C8, C9, C25, C26",https://digikey.my
-"CL21A106KAFNNNE (10uF 25V X5R 0805 Capacitor)",4,0.60,2.40,"C23, C28",https://digikey.my
-"CL10A106KP8NNNC (10uF 10V X5R 0603 Capacitor)",4,0.45,1.80,"C39, C40",https://digikey.my
-"RC0603FR-0710KL (10k Ohm 1% 0603 Resistor)",20,0.12,2.40,"R5, R6, R10, R16, R20, R21, R24, R27, R28, R33-R35",https://digikey.my
-"RC0603FR-07100KL (100k Ohm 1% 0603 Resistor)",6,0.12,0.72,"R7, R23, R30",https://digikey.my
-"RC0603FR-071KL (1k Ohm 1% 0603 Resistor)",6,0.12,0.72,"R17, R29, R31, R32",https://digikey.my
-"RC0603FR-07100RL (100 Ohm 1% 0603 Resistor)",6,0.12,0.72,"R18, R19, R25, R26",https://digikey.my
-"RC0603FR-0722RL (22 Ohm 1% 0603 Resistor)",5,0.12,0.60,"R3, R4, R22",https://digikey.my
-"RC0603FR-075K1L (5.1k Ohm 1% 0603 Resistor)",4,0.12,0.48,"R1, R2",https://digikey.my
-"RC0603FR-074K7L (4.7k Ohm 1% 0603 Resistor)",4,0.12,0.48,"R12, R13",https://digikey.my
-"RC0603FR-0733RL (33 Ohm 1% 0603 Resistor)",4,0.12,0.48,"R36, R37",https://digikey.my
-"RC0603FR-07330RL (330 Ohm 1% 0603 Resistor)",3,0.12,0.36,R11,https://digikey.my
-"RC0603FR-0710RL (10 Ohm 1% 0603 Resistor)",3,0.12,0.36,R8,https://digikey.my
-"RC0603FR-073R3L (3.3 Ohm 1% 0603 Resistor)",3,0.12,0.36,R9,https://digikey.my
-"RC0603FR-071K1L (1.1k Ohm 1% 0603 Resistor)",3,0.12,0.36,R14,https://digikey.my
-"RC0603FR-071K8L (1.8k Ohm 1% 0603 Resistor)",3,0.12,0.36,R15,https://digikey.my
-"MBR0530T1G (0.5A 30V Schottky Diode SOD-123)",5,0.80,4.00,"D1, D2, D3",https://digikey.my
-"AO3400A (30V 5.7A N-Channel MOSFET SOT-23)",3,0.90,2.70,Q1,https://digikey.my
-"LTST-C170KSKT (Yellow/Amber 0805 Status LED)",2,0.65,1.30,D14,https://digikey.my
-"LTST-C170KRKT (Red 0805 Status LED)",2,0.65,1.30,D15,https://digikey.my
-"LTST-C170KGKT (Green 0805 Status LED)",3,0.70,2.10,"D16, D17",https://digikey.my
-"Waveshare 4.26-inch Raw E-Paper Display (800x480 GDEQ0426T82)",1,115.00,115.00,Display,https://waveshare.com
-"3.7V 2000mAh 804050 LiPo Pouch Battery (JST-PH 2.0mm)",1,18.00,18.00,Battery,https://shopee.com.my
-"4 Ohm 3W Enclosed Mini Speaker (31x28x15mm JST-PH 2.0mm)",1,10.30,10.30,Speaker,https://shopee.com.my
-"Cherry MX Mechanical Key Switches + Keycaps",3,2.50,7.50,"SW3, SW4, SW5",https://shopee.com.my
-"10-Pin 1-to-1 1.0mm JST-SH Jumper Cable (A10SR10SR30K152B)",1,4.00,4.00,"J6-J7 Cable",https://digikey.my
-"4-Layer Custom PCB (5 pcs) + Frameless Solder Stencil",1,85.00,85.00,Left & Right PCB,https://jlcpcb.com
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Designators
+ESP32-S3-WROOM-2-N32R16V (WiFi/BLE Module 32MB Flash 16MB PSRAM),Part,2,13.07,26.14,https://www.digikey.my/en/products/detail/espressif-systems/ESP32-S3-WROOM-2-N32R16V/25811280,,Grant,,"U3, U7"
+BQ24075RGTT (1.5A LiPo Battery Charger IC VQFN-16),Part,1,3.11,3.11,https://www.digikey.my/en/products/detail/texas-instruments/BQ24075RGTT/1960932,,Grant,,U5
+TPS63061DSCT (3.3V Buck-Boost Converter IC WSON-10),Part,1,3.88,3.88,https://www.digikey.my/en/products/detail/texas-instruments/TPS63061DSCT/2812708,,Grant,,U6
+MAX17048G+T10 (1S LiPo Fuel Gauge IC TDFN-8),Part,1,4.61,4.61,https://www.digikey.my/en/products/detail/analog-devices-inc-maxim-integrated/MAX17048G-T10/3758921,,Grant,,U12
+MAX98357AETE+T (I2S 3W Class-D Audio Amplifier TQFN-16),Part,1,4.11,4.11,https://www.digikey.my/en/products/detail/analog-devices-inc-maxim-integrated/MAX98357AETE-T/4936122,,Grant,,U1
+ICS-43434 (Bottom-Port I2S MEMS Microphone LGA-6),Part,1,3.92,3.92,https://www.digikey.my/en/products/detail/tdk-invensense/ICS-43434/6140298,,Grant,,MK1
+USBLC6-2SC6 (USB 2.0 ESD Protection Array SOT-23-6),Part,1,0.57,0.57,https://www.digikey.my/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559,,Grant,,U4
+FH12-24S-0.5SH(55) (24-Pin 0.5mm Bottom-Contact FPC Socket),Part,1,2.41,2.41,https://www.digikey.my/en/products/detail/hirose-electric-co-ltd/FH12-24S-0-5SH-55/1110322,,Grant,,J2
+S2B-PH-SM4-TB(LF)(SN) (2-Pin 2.0mm Horizontal JST-PH Header),Part,2,0.49,0.98,https://www.digikey.my/en/products/detail/jst-sales-america-inc/S2B-PH-SM4-TB/926655,,Grant,,"J3, J4"
+SM10B-SRSS-TB(LF)(SN) (10-Pin 1.0mm Horizontal JST-SH Header),Part,2,0.98,1.96,https://www.digikey.my/en/products/detail/jst-sales-america-inc/SM10B-SRSS-TB/926716,,Grant,,"J6, J7"
+DM3AT-SF-PEJM5 (Push-Push MicroSD Card Socket),Part,1,3.55,3.55,https://www.digikey.my/en/products/detail/hirose-electric-co-ltd/DM3AT-SF-PEJM5/2533565,,Grant,,J5
+12401832E402A (16-Pin USB Type-C Horizontal SMD Receptacle),Part,1,1.80,1.80,https://www.digikey.my/en/products/detail/amphenol-cs-commercial-products/12401832E402A/6965178,,Grant,,J1
+NLV32T-100J-EFD (10uH 1210 SMD Power Inductor),Part,1,0.22,0.22,https://www.digikey.my/en/products/detail/tdk/NLV32T-100J-EFD/4741532,,Grant,,L1
+SRP4020TA-1R0M (1uH >3A 4.0x4.0mm Shielded Inductor),Part,1,1.13,1.13,https://www.digikey.my/en/products/detail/bourns-inc/SRP4020TA-1R0M/4901001?s=N4IgTCBcDaIMoCUAKAWADGNAVAggWgEYE0BZEAXQF8g,,Grant,,L2
+PCM12SMTR (SPDT Horizontal SMD Power Slide Switch),Part,1,1.28,1.28,https://www.digikey.my/en/products/detail/littelfuse-c-k/PCM12SMTR/1640112,,Grant,,SW15
+RS-282G05A3-SM RT (2-Pin 3.5x6.0mm SMD Tactile Switch),Part,2,1.11,2.22,https://www.digikey.my/en/products/detail/littelfuse-c-k/RS-282G05A3-SM-RT/2747190,,Grant,,"SW1, SW2"
+1655 / WS2812B 5050 (Addressable RGB LED),Part,8,4.50,36.00,https://www.digikey.my/en/products/detail/adafruit-industries-llc/1655/5154679,,Paying myself,,D4-D11
+C1608X7R1H104K080AA (100nF 50V X7R 0603 Capacitor),Part,20,0.06,1.20,https://www.digikey.my/en/products/detail/tdk/C1608X7R1H104K080AA/513811?s=N4IgTCBcDaIMIEYBsAGAHADQOwCUEAkEUAWAaXRQEFKQBdAXyA,,Grant,,"C1, C4, C7, C18-C21, C27, C29, C30, C34, C36-C38"
+CC0603KRX5R9BB105 (1uF 50V X7R 0603 Capacitor),Part,12,0.197,2.364,https://www.digikey.my/en/products/detail/yageo/CC0603KRX5R9BB105/5195195?s=N4IgTCBcDaIMJwAwDZEGYDSAlAGgViwE4AhYgRkTxAF0BfIA,,Grant,,"C6, C10-C17, C24, C33"
+CC0805MKX5R6BB226 (22uF 25V X5R 0805 Capacitor),Part,6,0.66,3.96,https://www.digikey.my/en/products/detail/yageo/CC0805MKX5R6BB226/5195306?s=N4IgTCBcDaIMJwAwA5EFYCyBpAGmgSgGwBCxYYhIAugL5A,,Grant,,"C5, C31, C32, C35"
+CL21B475KAFNNNE (4.7uF 25V X7R 0805 Capacitor),Part,6,0.50,3.00,https://www.digikey.my/en/products/detail/samsung-electro-mechanics/CL21B475KAFNNNE/3888627?s=N4IgTCBcDaIMIBkwEYBCAWA7AVgNIEEAxAOVIFEQBdAXyA,,Grant,,"C8, C9, C25, C26"
+CC0805KKX5R8BB106 (10uF 25V X5R 0805 Capacitor),Part,4,0.56,2.24,https://www.digikey.my/en/products/detail/yageo/CC0805KKX5R8BB106/5195275?s=N4IgTCBcDaIMJwAwA5EFYDSGAaaBKyAQoQIyIBsIAugL5A,,Grant,,"C23, C28"
+LMK107BJ106MALTD (10uF 10V X5R 0603 Capacitor),Part,4,0.64,2.56,https://www.digikey.my/en/products/detail/taiyo-yuden/LMK107BJ106MALTD/2269341?s=N4IgTCBcDaIDIFkDSBGADAdgEICl0DYEBBOAFQBEQBdAXyA,,Grant,,"C39, C40"
+RC0603FR-0710KL (10k Ohm 1% 0603 Resistor),Part,20,0.028,0.56,https://www.digikey.my/en/products/detail/yageo/RC0603FR-0710KL/726880?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIxIDSAMiALoC%2BQA,,Grant,,"R5, R6, R10, R16, R20, R21, R24, R27, R28, R33-R35"
+RC0603FR-07100KL (100k Ohm 1% 0603 Resistor),Part,6,0.10,0.60,https://www.digikey.my/en/products/detail/yageo/RC0603FR-07100KL/726889?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIxJIDSAMgAQgC6AvkA,,Grant,,"R7, R23, R30"
+RC0603FR-071KL (1k Ohm 1% 0603 Resistor),Part,6,0.10,0.60,https://www.digikey.my/en/products/detail/yageo/RC0603FR-071KL/726843?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIwDSAMiALoC%2BQA,,Grant,,"R17, R29, R31, R32"
+RC0603FR-07100RL (100 Ohm 1% 0603 Resistor),Part,6,0.10,0.60,https://www.digikey.my/en/products/detail/yageo/RC0603FR-07100RL/726888?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIxJJwAyIAugL5A,,Grant,,"R18, R19, R25, R26"
+RC0603FR-0722RL (22 Ohm 1% 0603 Resistor),Part,5,0.10,0.50,https://www.digikey.my/en/products/detail/yageo/RC0603FR-0722RL/727055?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7GGHADIgC6AvkA,,Grant,,"R3, R4, R22"
+RC0603FR-075K1L (5.1k Ohm 1% 0603 Resistor),Part,4,0.10,0.40,https://www.digikey.my/en/products/detail/yageo/RC0603FR-075K1L/727268?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AKwDSAjADIgC6AvkA,,Grant,,"R1, R2"
+RC0603FR-074K7L (4.7k Ohm 1% 0603 Resistor),Part,4,0.10,0.40,https://www.digikey.my/en/products/detail/yageo/RC0603FR-074K7L/727212?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7ACwDS%2BAMiALoC%2BQA,,Grant,,"R12, R13"
+RC0603FR-0733RL (33 Ohm 1% 0603 Resistor),Part,4,0.10,0.40,https://www.digikey.my/en/products/detail/yageo/RC0603FR-0733RL/727158?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7OunADIgC6AvkA,,Grant,,"R36, R37"
+RC0603FR-07330RL (330 Ohm 1% 0603 Resistor),Part,3,0.10,0.30,https://www.digikey.my/en/products/detail/yageo/RC0603FR-07330RL/727162?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7OuknADIgC6AvkA,,Grant,,R11
+RC0603FR-0710RL (10 Ohm 1% 0603 Resistor),Part,3,0.10,0.30,https://www.digikey.my/en/products/detail/yageo/RC0603FR-0710RL/726879?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIxJwAyIAugL5A,,Grant,,R8
+RC0603FR-073R3L (3.3 Ohm 1% 0603 Resistor),Part,3,0.10,0.30,https://www.digikey.my/en/products/detail/yageo/RC0603FR-073R3L/5918348?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7OnOgDIgC6AvkA,,Grant,,R9
+RC0603FR-071K1L (1.1k Ohm 1% 0603 Resistor),Part,3,0.10,0.30,https://www.digikey.my/en/products/detail/yageo/RC0603FR-071K1L/726848?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIwDShAMiALoC%2BQA,,Grant,,R14
+RC0603FR-071K8L (1.8k Ohm 1% 0603 Resistor),Part,3,0.10,0.30,https://www.digikey.my/en/products/detail/yageo/RC0603FR-071K8L/726874?s=N4IgTCBcDaIEoGEAMA2JBmAYnAtEg7AIwDSAHADIgC6AvkA,,Grant,,R15
+MBR0530T1G (0.5A 30V Schottky Diode SOD-123),Part,3,0.31,0.93,https://www.digikey.my/en/products/detail/onsemi/MBR0530T1G/918575?s=N4IgTCBcDaILICEBKAGArAZhQFQIwHEQBdAXyA,,Grant,,"D1, D2, D3"
+AO3400A (30V 5.7A N-Channel MOSFET SOT-23),Part,2,0.52,1.04,https://www.digikey.my/en/products/detail/alpha-omega-semiconductor-inc/AO3400A/1855772?s=N4IgTCBcDaIIIHkDMAWADGuIC6BfIA,,Grant,,Q1
+LTST-C170KSKT (Yellow/Amber 0805 Status LED),Part,1,0.18,0.18,https://www.digikey.my/en/products/detail/liteon/LTST-C170KSKT/386781?s=N4IgTCBcDaIDIBUDKCC0BhAjAdgAwGkl8EQBdAXyA,,Grant,,D14
+LTST-C170KRKT (Red 0805 Status LED),Part,1,0.18,0.18,https://www.digikey.my/en/products/detail/liteon/LTST-C170KSKT/386781?s=N4IgTCBcDaIDIBUDKCC0BhAjAdgAwGkl8EQBdAXyA,,Grant,,D15
+LTST-C170KGKT (Green 0805 Status LED),Part,2,0.19,0.38,https://www.digikey.my/en/products/detail/liteon/LTST-C170KGKT/386777?s=N4IgTCBcDaIDIBUDKCC0BhAjAdgAwGkBxfBEAXQF8g,,Grant,,"D16, D17"
+Waveshare 4.26-inch Raw E-Paper Display (800x480 GDEQ0426T82),Part,1,30.00,30.00,https://www.waveshare.com/4.26inch-e-paper.htm,,Grant,,Display
+3.7V 2000mAh 804050 LiPo Pouch Battery (JST-PH 2.0mm),Part,1,11.00,11.00,https://www.aliexpress.com/item/1005010717162366.html,,Grant,,Battery
+4 Ohm 3W Enclosed Mini Speaker (31x28x15mm JST-PH 2.0mm),Part,1,3.46,3.46,https://www.aliexpress.com/item/1005009465741899.html,,Paying myself,,Speaker
+Cherry MX Mechanical Key Switches,Part,3,1.85,5.55,https://www.aliexpress.com/item/1005002162885278.html,,Paying myself,,"SW3, SW4, SW5"
+10-Pin 1-to-1 1.0mm JST-SH Jumper Cable (A10SR10SR30K152B),Part,1,2.46,2.46,https://www.digikey.my/en/products/detail/jst-sales-america-inc/A10SR10SR30K152B/6708510?s=N4IgTCBcDaIIIEYAMBlASs9BmJBpBArGAEIgC6AvkA,,Paying myself,,J6-J7 Cable
+JLCPCB 4-Layer PCB,PCB,1,30.20,30.20,https://jlcpcb.com,,Grant,,Left & Right PCB
+JLCPCB PCB Assemby Services,PCB,1,98.45,98.45,https://jlcpcb.com,,Grant,,
+3D Printed Enclosure,3D printed,1,15.00,15.00,https://printlegion.hackclub.com/,,Grant,,
+JLCPCB Shipping (UPS WORLDWIDE EXPRESS SAVER),Shipping,1,9.09,9.09,,,Grant,,
+WAVESHARE SHIPPING (Registered Post Air Mail (ETD: 12-28days) $10.00),Shipping,1,10.00,10.00,,,Grant,,
+Aliexpress Shipping fee,Part,1,3.01,3.01,,,Grant,,
+Total,,,,339.704,,,,,
+Grant total,,,,292.234,,,,,
