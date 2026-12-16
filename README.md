@@ -41,9 +41,13 @@ LonoTab splits the workload across two ESP32-S3-WROOM-2-N32R16V modules (32 MB F
 
 • Production/ — Gerber file and STL file 
 
-## Quick Setup
+## Setup
 
 Follow the guide in FIRMWARE_UPLOAD_GUIDE.md
+
+## CAD
+
+https://cad.onshape.com/documents/8ffb1b7fcfb77b282b2ee0e2/w/4b52bd44b75a33b0b40fc40b/e/e687235cceda7601a44a92fa?renderMode=0&uiState=6b22934675305ce98b60350d
 
 ## Credits
 
