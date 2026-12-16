@@ -18,7 +18,8 @@ LonoTab/
 │       ├── u7_pengpt_display.ino
 │       └── partitions.csv
 ├── scripts/
-│   └── build_all_kssm.py
+│   ├── build_all_kssm.py
+│   └── prepare_firmware_sd.py
 ├── syllabus_db/
 │   ├── 01_mathematics_f4_f5.json
 │   ├── 02_addmath_f4_f5.json
@@ -56,6 +57,17 @@ LonoTab/
        ├── u7_pengpt.bin
        └── pengpt_weights.bin
    ```
+4. To stage only the U7 firmware and optional weights, use the preparation script:
+   ```bash
+   python scripts/prepare_firmware_sd.py \
+     --card /path/to/mount \
+     --firmware build/u7_pengpt_display.ino.bin \
+     --weights /path/to/pengpt_weights.bin
+   ```
+   - Replace `/path/to/mount` with the MicroSD card mount point or drive.
+   - `--weights` may be omitted if no weights are being updated.
+   - The script creates `/firmware_u7/` and copies the files under the exact names required by U3.
+   - A binary with a filename like `u7_pengpt_display.ino.bin` is the application binary. Do not use `merged.bin` or a bootloader-only binary.
 
 ---
 
@@ -78,13 +90,20 @@ LonoTab/
 
 ## 4. Step 3: Compile `U7` Binary (`PenGPT + E-Paper`)
 
-1. Open `firmware/u7_pengpt_display/u7_pengpt_display.ino` in Arduino IDE (make sure `partitions.csv` is inside the same folder).
-2. Go to **Sketch → Export Compiled Binary (`Ctrl + Alt + S`)**.
-3. Copy the exported `.bin` file onto your MicroSD card at:
-   `/firmware_u7/u7_pengpt.bin`
-4. Copy your quantized `int8` PenGPT weights file (`~6 MB`) onto your MicroSD card at:
-   `/firmware_u7/pengpt_weights.bin`
-5. Insert the MicroSD card into **`J5`** on the Left PCB.
+1. Open `Firmware/u7_pengpt_display/u7_pengpt_display.ino` in Arduino IDE.
+2. In **Tools**, select `ESP32S3 Dev Module`, `32MB (256Mb)` Flash Size, `OPI 80MHz` Flash Mode, `OPI PSRAM`, and `USB CDC On Boot: Enabled`.
+3. Keep `Firmware/u7_pengpt_display/partitions.csv` beside the sketch and select a custom partition scheme. The file must use `app0` at `0x10000`, `weights` at `0x410000`, and a data partition named `weights` for the PenGPT weight file.
+4. Compile and export the application binary:
+   **Sketch → Export Compiled Binary (`Ctrl + Alt + S`)**.
+5. Locate `u7_pengpt_display.ino.bin` in the Arduino build output directory. Copy it and the quantized `int8` PenGPT weights file to the card with:
+   ```bash
+   python scripts/prepare_firmware_sd.py \
+     --card /path/to/mount \
+     --firmware /path/to/u7_pengpt_display.ino.bin \
+     --weights /path/to/pengpt_weights.bin
+   ```
+   This installs the binary as `/firmware_u7/u7_pengpt.bin` and the weights as `/firmware_u7/pengpt_weights.bin`.
+6. Insert the MicroSD card into **`J5`** on the Left PCB.
 
 ---
 
