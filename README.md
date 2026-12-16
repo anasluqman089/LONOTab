@@ -48,3 +48,23 @@ Follow the guide in FIRMWARE_UPLOAD_GUIDE.md
 ## Credits
 
 Credits to Greydanus for the open source PenGPT ( https://github.com/greydanus/pengpt )
+
+## Schematics
+
+<img width="762" height="484" alt="image" src="https://github.com/user-attachments/assets/7fdae3f5-59fa-4422-bb33-fa761e2dc027" />
+
+(You can also go to PCB/ to see the the .pdf)
+
+## PCB Designs
+
+<img width="800" height="537" alt="image" src="https://github.com/user-attachments/assets/39441bc6-0882-4a65-82ab-edfbc0cac4ce" />
+
+<img width="732" height="538" alt="image" src="https://github.com/user-attachments/assets/4e7955b8-34c8-426b-a2ef-bebaaceeddae" />
+
+## CAD
+
+<img width="940" height="491" alt="image" src="https://github.com/user-attachments/assets/16a3164c-839e-4dee-911b-b580613f145e" />
+
+<img width="1017" height="546" alt="image" src="https://github.com/user-attachments/assets/c409d04f-5902-4bfc-86d8-27f880fedf00" />
+
+<img width="875" height="420" alt="image" src="https://github.com/user-attachments/assets/35ac9fac-6775-4e96-b446-698108db56d2" />
